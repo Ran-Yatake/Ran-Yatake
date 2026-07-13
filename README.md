@@ -61,6 +61,9 @@
 <a href="https://www.credly.com/badges/5bfa35c6-07a0-4194-818f-4145a0c32877/public_url">
   <img src="https://images.credly.com/size/220x220/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" width="110">
 </a>
+<a href="https://www.credly.com/badges/4338219d-6558-4946-9cc0-d5b77d0337aa/public_url">
+  <img src="https://images.credly.com/size/220x220/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" width="110">
+</a>
 <a href="https://www.credly.com/badges/30967551-6a07-459f-a44a-49313acebb14/public_url">
   <img src="https://images.credly.com/size/220x220/images/4d08274f-64c1-495e-986b-3143f51b1371/image.png" width="110">
 </a>
