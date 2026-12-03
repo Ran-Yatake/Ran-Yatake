@@ -70,6 +70,9 @@
 <a href="https://www.credly.com/badges/9dd41281-4fa9-4dab-9e50-d19faf40f93a/public_url">
   <img src="https://images.credly.com/size/220x220/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" width="110">
 </a>
+<a href="https://learn.microsoft.com/api/credentials/share/ja-jp/YatakeRan-0731/C806ACFFE175B1FD?sharingId=3F312B9A0C27380">
+  <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="110">
+</a>
 ---
 
 ## App
